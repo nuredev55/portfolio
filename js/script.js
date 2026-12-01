@@ -90,24 +90,3 @@ if ("IntersectionObserver" in window) {
 }
 
 document.querySelector("#year").textContent = new Date().getFullYear();
-
-const contactForm = document.querySelector("#contact-form");
-contactForm?.addEventListener("submit", event => {
-  event.preventDefault();
-  const formData = new FormData(contactForm);
-  const name = String(formData.get("name") || "").trim();
-  const email = String(formData.get("email") || "").trim();
-  const message = String(formData.get("message") || "").trim();
-  const status = document.querySelector("#contact-form-status");
-
-  if (!name || !email || !message) {
-    status.textContent = "Please complete all fields before continuing.";
-    return;
-  }
-
-  const subject = `Portfolio message from ${name}`;
-  const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
-  const mailto = `mailto:nuredink765@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  status.textContent = "Opening your email app. Review the message and press Send to deliver it.";
-  window.location.href = mailto;
-});

@@ -164,31 +164,15 @@ main { isolation: isolate; }
 .labs-empty > svg { width: 24px; height: 24px; flex: 0 0 auto; color: var(--cyan); }
 .labs-empty h3 { margin: 0 0 6px; font-size: clamp(18px, .25vw + 17px, 20px); font-weight: 600; line-height: 1.3; }
 .labs-empty p { margin: 0; color: var(--muted); font-size: clamp(15px, .15vw + 14px, 16px); line-height: 1.7; }
-.contact-intro { max-width: 760px; margin: -20px 0 30px; color: var(--muted); font-size: clamp(15px, .25vw + 14px, 17px); line-height: 1.7; }
-.contact-layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: start; gap: 20px; }
-.contact-details { display: grid; gap: 12px; }
-.contact-card { min-width: 0; min-height: 82px; display: flex; align-items: center; gap: 14px; padding: 14px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); transition: background .2s, border-color .2s, transform .2s; }
-.contact-card:hover { transform: translateY(-2px); border-color: rgba(59, 130, 246, .45); background: var(--elevated); }
-.contact-icon { width: 44px; height: 44px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid var(--border); border-radius: 10px; color: var(--soft); background: rgba(59, 130, 246, .06); transition: color .2s, border-color .2s; }
-.contact-card:hover .contact-icon { border-color: rgba(59, 130, 246, .4); color: var(--hover-accent); }
-.contact-icon > svg, .contact-brand-icon { width: 21px; height: 21px; display: block; }
-.github-icon { filter: brightness(0) invert(1); }
-.contact-card-copy { min-width: 0; flex: 1; display: grid; gap: 2px; }
-.contact-label { color: var(--muted); font-size: 12px; font-weight: 500; letter-spacing: .8px; text-transform: uppercase; }
-.contact-card strong { overflow-wrap: anywhere; color: var(--text); font-size: clamp(13px, .15vw + 12px, 15px); font-weight: 500; line-height: 1.45; }
-.contact-arrow { width: 17px; height: 17px; flex: 0 0 auto; color: var(--muted); transition: color .2s, transform .2s; }
-.contact-card:hover .contact-arrow { transform: translate(2px, -2px); color: var(--hover-accent); }
-.contact-email-button { width: fit-content; margin-top: 4px; }
-.contact-email-button svg, .contact-form button svg { width: 16px; height: 16px; }
-.contact-form { display: grid; gap: 15px; padding: 22px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); }
-.contact-form h3 { margin: 0; font-size: clamp(20px, .3vw + 18px, 22px); font-weight: 600; line-height: 1.3; }
-.contact-form-note { margin: -7px 0 0; color: var(--muted); font-size: 13px; line-height: 1.55; }
-.form-field { display: grid; gap: 6px; }
-.form-field label { font-size: 14px; font-weight: 500; }
-.form-field input, .form-field textarea { width: 100%; min-height: 46px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg-alt); color: var(--text); font: inherit; line-height: 1.5; }
-.form-field textarea { min-height: 136px; resize: vertical; }
-.form-field input::placeholder, .form-field textarea::placeholder { color: var(--muted); opacity: .8; }
-.contact-form-status { min-height: 1.5em; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.contact-section .section-heading { margin-inline: auto; text-align: center; }
+.contact-intro { max-width: 680px; margin: -20px auto 30px; color: var(--muted); font-size: clamp(15px, .25vw + 14px, 17px); line-height: 1.7; text-align: center; }
+.contact-links { display: flex; align-items: center; justify-content: center; gap: clamp(12px, 2vw, 20px); }
+.contact-icon-link { position: relative; width: 56px; height: 56px; display: grid; place-items: center; border: 1px solid var(--border); border-radius: 14px; background: var(--card); color: var(--soft); transition: background .2s, border-color .2s, box-shadow .2s, color .2s, transform .2s; }
+.contact-icon-link > svg, .github-mark { width: 23px; height: 23px; display: block; }
+.github-mark { background: currentColor; -webkit-mask: url("../assets/logos/github.svg") center / contain no-repeat; mask: url("../assets/logos/github.svg") center / contain no-repeat; }
+.contact-icon-link:hover, .contact-icon-link:focus-visible { transform: scale(1.06); border-color: rgba(59, 130, 246, .55); background: var(--elevated); color: var(--hover-accent); box-shadow: 0 0 22px rgba(59, 130, 246, .2); }
+.contact-icon-link:after { position: absolute; bottom: calc(100% + 9px); left: 50%; z-index: 2; padding: 5px 8px; transform: translate(-50%, 4px); border: 1px solid var(--border); border-radius: 6px; background: var(--card); color: var(--text); content: attr(data-tooltip); font-size: 12px; line-height: 1.3; opacity: 0; pointer-events: none; transition: opacity .16s, transform .16s, visibility .16s; visibility: hidden; white-space: nowrap; }
+.contact-icon-link:hover:after, .contact-icon-link:focus-visible:after { transform: translate(-50%, 0); opacity: 1; visibility: visible; }
 
 .footer { border-top: 1px solid var(--border); background: var(--bg); }
 .footer-main { display: grid; grid-template-columns: 1.2fr 1fr 1fr; align-items: start; gap: clamp(24px, 5vw, 72px); padding-top: 32px; padding-bottom: 28px; }
@@ -252,8 +236,8 @@ main { isolation: isolate; }
   .hero-actions { flex-direction: column; align-items: stretch; }
   .portrait-photo-frame { width: min(280px, 82vw); }
   .principles-grid, .skill-category-grid, .focus-grid, .project-status-grid, .project-grid, .tool-card-grid { grid-template-columns: 1fr; }
-  .contact-layout { grid-template-columns: 1fr; }
-  .contact-form { padding: 18px; }
+  .contact-links { gap: 14px; }
+  .contact-icon-link { width: 54px; height: 54px; }
   .principle-wide { grid-column: auto; }
   .education-card { grid-template-columns: 1fr; }
   .education-icon { width: 48px; height: 48px; }
