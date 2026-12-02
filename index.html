@@ -4,25 +4,31 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080B12">
-  <meta name="description" content="Nuredin Kebede is a Computer Science student at Jimma University developing practical skills in cybersecurity, Linux, networking, and programming.">
-  <meta property="og:title" content="Nuredin Kebede | Cybersecurity Portfolio">
-  <meta property="og:description" content="A Computer Science student building practical cybersecurity skills through continuous learning and hands-on practice.">
+  <title>Nuredin Kebede | Cybersecurity Student Portfolio</title>
+  <meta name="description" content="Portfolio of Nuredin Kebede, a Computer Science student at Jimma University developing practical skills in cybersecurity, Linux, networking, and programming.">
+  <meta name="author" content="Nuredin Kebede">
+  <meta property="og:title" content="Nuredin Kebede | Cybersecurity Student Portfolio">
+  <meta property="og:description" content="Computer Science student at Jimma University building practical skills in cybersecurity, Linux, networking, and programming.">
   <meta property="og:type" content="website">
-  <title>Nuredin Kebede | Cybersecurity Portfolio</title>
+  <meta property="og:site_name" content="Nuredin Kebede">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <!-- Marks JavaScript as available so scroll-reveal styles never hide content when scripts fail. -->
+  <script>document.documentElement.classList.add("js");</script>
   <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="orbital-background" aria-hidden="true"></div>
+
+  <!-- Decorative background grid and glow. -->
+  <div class="page-backdrop" aria-hidden="true"></div>
 
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Nuredin Kebede home">
+      <a class="brand" href="#home" aria-label="Nuredin Kebede, back to top">
         <span class="brand-mark">NK</span>
         <span class="brand-name">Nuredin Kebede</span>
       </a>
@@ -31,273 +37,378 @@
         <i class="menu-close-icon" data-lucide="x"></i>
       </button>
       <div class="nav-menu" id="nav-menu">
-        <div class="nav-links">
-          <a class="nav-link active" href="#home" data-nav-section="home">Home</a>
-          <a class="nav-link" href="#projects" data-nav-section="projects">Projects</a>
-          <a class="nav-link" href="#skills" data-nav-section="skills">Skills</a>
-          <a class="nav-link" href="#about" data-nav-section="about">About</a>
-          <a class="nav-link" href="#labs" data-nav-section="labs cybersecurity tools education">Labs</a>
-        </div>
-        <div class="nav-actions">
-          <a class="nav-contact" href="#contact" data-nav-section="contact"><i data-lucide="mail"></i>Contact</a>
-        </div>
+        <ul class="nav-links">
+          <li><a class="nav-link active" href="#home" aria-current="location">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#tools">Tools</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#labs">Labs</a></li>
+          <li><a class="nav-link" href="#certifications">Certifications</a></li>
+          <li><a class="nav-link nav-contact" href="#contact">Contact</a></li>
+        </ul>
       </div>
     </nav>
   </header>
 
   <main id="main">
+
+    <!-- 1. HOME -->
     <section class="hero section" id="home" aria-labelledby="hero-title">
       <div class="container hero-layout">
         <div class="hero-copy reveal">
           <p class="eyebrow">Hello, I'm</p>
-          <h1 id="hero-title"><span>Nuredin Kebede</span></h1>
+          <h1 id="hero-title">Nuredin Kebede</h1>
           <p class="hero-role">Cybersecurity Enthusiast</p>
-          <p class="hero-intro">I'm a Computer Science student at Jimma University developing practical skills in cybersecurity, Linux, networking, and programming through continuous learning and hands-on practice.</p>
+          <p class="hero-academic"><i data-lucide="graduation-cap"></i>Computer Science Student at Jimma University</p>
+          <p class="hero-intro">I'm developing practical skills in cybersecurity, Linux, networking, and programming through continuous learning and hands-on practice.</p>
           <div class="hero-actions">
             <a class="button" href="#projects">Explore My Work<i data-lucide="arrow-up-right"></i></a>
-            <a class="button button-secondary" href="#about">Learn More<i data-lucide="arrow-up-right"></i></a>
+            <a class="button button-secondary" href="#about">About Me<i data-lucide="arrow-up-right"></i></a>
           </div>
         </div>
-
         <div class="hero-art reveal">
-          <div class="portrait-photo-frame">
-            <img src="Pasted image.png" alt="Portrait of Nuredin Kebede" width="360" height="360" decoding="async" fetchpriority="high">
+          <!-- The portrait already includes its own blue ring, so no extra border is drawn around it. -->
+          <div class="portrait">
+            <picture>
+              <source srcset="assets/images/portrait.webp" type="image/webp">
+              <img src="assets/images/portrait.png" alt="Portrait of Nuredin Kebede smiling, wearing a silver vest against a blue background" width="720" height="720" decoding="async" fetchpriority="high">
+            </picture>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt" id="projects">
+    <!-- 2. ABOUT -->
+    <section class="section section-alt" id="about" aria-labelledby="about-title">
       <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Selected work</p>
-          <h2>Projects</h2>
-        </div>
-        <div class="project-groups">
-          <section class="project-group" aria-labelledby="featured-projects-title">
-            <h3 class="project-group-title" id="featured-projects-title">Featured Projects</h3>
-            <div class="project-empty-state reveal">
-              <i data-lucide="folder-git-2"></i>
-              <div><h4>No completed projects to feature yet</h4><p>Finished work will appear here when it is ready to share.</p></div>
-            </div>
-          </section>
-          <section class="project-group" aria-labelledby="other-projects-title">
-            <h3 class="project-group-title" id="other-projects-title">Other Projects</h3>
-            <p class="project-empty-note reveal">No additional projects to share yet. Practical cybersecurity activities are listed in <a href="#labs">Labs</a>.</p>
-          </section>
-          <section class="project-group" aria-labelledby="upcoming-projects-title">
-            <h3 class="project-group-title" id="upcoming-projects-title">Upcoming Projects</h3>
-            <div class="project-grid">
-              <article class="project-card reveal">
-                <div class="project-visual"><i data-lucide="file-text"></i><span>TECHNICAL WRITING</span></div>
-                <div class="project-content">
-                  <div class="project-meta"><span class="project-status">PLANNED</span><span class="project-category">Documentation</span></div>
-                  <h3>Cybersecurity Learning Documentation</h3>
-                  <p>Document study notes, lab observations, and lessons learned.</p>
-                  <p class="project-tech"><span>Technologies</span><strong>Markdown · Git</strong></p>
-                </div>
-              </article>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
+        <header class="section-heading reveal">
+          <p class="eyebrow">Who I am</p>
+          <h2 id="about-title">About</h2>
+        </header>
 
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Technical skills</p>
-          <h2>Technical <span>Skills</span></h2>
+        <div class="about-intro reveal">
+          <h3>About Me</h3>
+          <p>I'm a Computer Science student at Jimma University with a growing interest in cybersecurity. I enjoy understanding how computer systems and networks work, exploring security concepts, and building practical technical skills. My goal is a strong foundation in cybersecurity through continuous learning and hands-on practice.</p>
         </div>
-        <div class="skill-category-grid">
-          <div class="skill-category reveal">
-            <h3>Programming</h3>
-            <article class="skill-badge"><div><b><img class="tech-logo" src="assets/logos/cplusplus.svg" alt="C++ logo">C++</b><span class="level">Studied</span></div></article>
-            <article class="skill-badge"><div><b><img class="tech-logo" src="assets/logos/java.svg" alt="Java logo">Java</b><span class="level">Studied</span></div></article>
-            <article class="skill-badge"><div><b><img class="tech-logo" src="assets/logos/javascript.svg" alt="JavaScript logo">JavaScript</b><span class="level">Studied</span></div></article>
-          </div>
-          <div class="skill-category reveal">
-            <h3>Web</h3>
-            <article class="skill-badge"><div><b><img class="tech-logo" src="assets/logos/html5.svg" alt="HTML5 logo">HTML5</b><span class="level">Practicing</span></div></article>
-            <article class="skill-badge"><div><b><img class="tech-logo" src="assets/logos/css3.svg" alt="CSS3 logo">CSS3</b><span class="level">Practicing</span></div></article>
-          </div>
-          <div class="skill-category reveal">
-            <h3>Operating Systems</h3>
-            <article class="skill-badge"><div><b><img class="tech-logo" src="assets/logos/linux.svg" alt="Linux Tux logo">Linux</b><span class="level">Learning</span></div></article>
-            <article class="skill-badge"><div><b>Ubuntu</b><span class="level">Learning</span></div></article>
-          </div>
-          <div class="skill-category reveal">
-            <h3>Version Control</h3>
-            <article class="skill-badge"><div><b><img class="tech-logo" src="assets/logos/git.svg" alt="Git logo">Git</b><span class="level">Familiar</span></div></article>
-            <article class="skill-badge"><div><b><img class="tech-logo" src="assets/logos/github.svg" alt="GitHub logo">GitHub</b><span class="level">Familiar</span></div></article>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <section class="section section-alt" id="about">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">About</p>
-          <h2>About <span>Me</span></h2>
-        </div>
-        <div class="about-layout">
-          <div class="about-photo-frame reveal">
-            <img src="Pasted image.png" alt="Portrait of Nuredin Kebede" width="360" height="360" loading="lazy" decoding="async">
-          </div>
-          <div class="about-copy reveal">
-            <h3>Nuredin Kebede</h3>
-            <p class="about-role">Computer Science Student <span aria-hidden="true">|</span> Cybersecurity Enthusiast</p>
-            <p class="about-intro-copy">I'm Nuredin Kebede, a Computer Science student at Jimma University with a growing interest in cybersecurity. I enjoy understanding how computer systems and networks work, exploring security concepts, and developing practical technical skills. My goal is to build a strong foundation in cybersecurity through continuous learning and hands-on experience.</p>
-          </div>
-        </div>
-        <div class="about-details-grid">
-          <section class="about-panel journey-panel reveal" aria-labelledby="journey-title">
-            <div class="about-panel-heading"><i data-lucide="route"></i><h3 id="journey-title">My Journey</h3></div>
-            <ol class="journey-timeline">
-              <li><span class="journey-icon"><i data-lucide="book-open"></i></span><div><h4>Computer Science Fundamentals</h4><p>Building a foundation in core computing concepts.</p></div></li>
-              <li><span class="journey-icon"><i data-lucide="code-2"></i></span><div><h4>Programming</h4><p>Learning C++, Java, and JavaScript.</p></div></li>
-              <li><span class="journey-icon"><i data-lucide="globe"></i></span><div><h4>Web Development</h4><p>Exploring HTML and CSS fundamentals.</p></div></li>
-              <li><span class="journey-icon"><i data-lucide="terminal"></i></span><div><h4>Linux and Ubuntu</h4><p>Learning Linux systems and administration.</p></div></li>
-              <li><span class="journey-icon"><i data-lucide="shield"></i></span><div><h4>Cybersecurity Studies</h4><p>Beginning focused study of security concepts and networks.</p></div></li>
-              <li><span class="journey-icon"><i data-lucide="flask-conical"></i></span><div><h4>Practical Learning</h4><p>Developing skills through exercises and security labs.</p></div></li>
+        <div class="about-grid">
+          <section class="panel reveal" aria-labelledby="journey-title">
+            <div class="panel-heading"><i data-lucide="route"></i><h3 id="journey-title">My Journey</h3></div>
+            <ol class="timeline">
+              <li><span class="timeline-icon"><i data-lucide="book-open"></i></span><div><h4>Computer Science Fundamentals</h4><p>Building a foundation in core computing concepts.</p></div></li>
+              <li><span class="timeline-icon"><i data-lucide="code-xml"></i></span><div><h4>Programming</h4><p>Studying C++, Java, and JavaScript.</p></div></li>
+              <li><span class="timeline-icon"><i data-lucide="globe"></i></span><div><h4>Web Fundamentals</h4><p>Practicing HTML and CSS.</p></div></li>
+              <li><span class="timeline-icon"><i data-lucide="terminal"></i></span><div><h4>Linux and Ubuntu</h4><p>Learning the command line and system basics.</p></div></li>
+              <li><span class="timeline-icon"><i data-lucide="shield"></i></span><div><h4>Cybersecurity Learning</h4><p>Beginning focused study of security concepts and networking.</p></div></li>
+              <li><span class="timeline-icon"><i data-lucide="flask-conical"></i></span><div><h4>Practical Learning</h4><p>Developing skills through exercises and planned labs.</p></div></li>
             </ol>
           </section>
-          <div class="about-sidebar">
-            <section class="about-panel education-panel reveal" aria-labelledby="about-education-title">
-              <div class="about-panel-heading"><i data-lucide="graduation-cap"></i><h3 id="about-education-title">Education</h3></div>
-              <h4>Jimma University</h4>
-              <p>Computer Science</p>
-              <p class="education-location"><i data-lucide="map-pin"></i>Ethiopia</p>
+
+          <div class="about-side">
+            <section class="panel reveal" aria-labelledby="education-title">
+              <div class="panel-heading"><i data-lucide="graduation-cap"></i><h3 id="education-title">Education</h3></div>
+              <p class="education-name">Jimma University</p>
+              <p class="education-detail">Computer Science</p>
+              <p class="education-detail with-icon"><i data-lucide="map-pin"></i>Ethiopia</p>
             </section>
-            <section class="about-panel learning-panel reveal" aria-labelledby="learning-title">
-              <div class="about-panel-heading"><i data-lucide="book-open-check"></i><h3 id="learning-title">Current Focus</h3></div>
-              <ul class="focus-list">
-                <li><i data-lucide="terminal"></i><div><h4>Linux</h4><p>System fundamentals and administration.</p></div></li>
-                <li><i data-lucide="network"></i><div><h4>Networking</h4><p>Network architecture and protocols.</p></div></li>
-                <li><i data-lucide="shield-check"></i><div><h4>Cybersecurity</h4><p>Security principles and fundamentals.</p></div></li>
-                <li><i data-lucide="flask-conical"></i><div><h4>Practical Labs</h4><p>Hands-on learning and experimentation.</p></div></li>
+
+            <section class="panel reveal" aria-labelledby="focus-title">
+              <div class="panel-heading"><i data-lucide="target"></i><h3 id="focus-title">Current Focus</h3></div>
+              <ul class="icon-list">
+                <li><i data-lucide="terminal"></i>Linux fundamentals</li>
+                <li><i data-lucide="network"></i>Computer networking</li>
+                <li><i data-lucide="shield-check"></i>Cybersecurity fundamentals</li>
+                <li><i data-lucide="flask-conical"></i>Practical learning</li>
               </ul>
             </section>
           </div>
         </div>
-        <section class="about-approach reveal" aria-labelledby="approach-title">
-          <div class="about-panel-heading"><i data-lucide="compass"></i><h3 id="approach-title">Personal Approach</h3></div>
-          <ul class="approach-list">
-            <li><i data-lucide="book-open-check"></i><span>Continuous Learning</span></li>
-            <li><i data-lucide="puzzle"></i><span>Problem-Solving</span></li>
-            <li><i data-lucide="shield-check"></i><span>Ethical Responsibility</span></li>
-            <li><i data-lucide="search"></i><span>Curiosity</span></li>
-            <li><i data-lucide="users-round"></i><span>Teamwork</span></li>
+
+        <section class="approach reveal" aria-labelledby="approach-title">
+          <div class="panel-heading"><i data-lucide="compass"></i><h3 id="approach-title">Personal Approach</h3></div>
+          <ul class="icon-list approach-list">
+            <li><i data-lucide="book-open-check"></i>Continuous learning</li>
+            <li><i data-lucide="puzzle"></i>Problem-solving</li>
+            <li><i data-lucide="scale"></i>Ethical responsibility</li>
+            <li><i data-lucide="search"></i>Curiosity</li>
+            <li><i data-lucide="users-round"></i>Teamwork</li>
           </ul>
         </section>
-        <div class="about-connect">
-          <h3>Let's Connect</h3>
-          <div class="contact-links about-contact-links reveal" role="group" aria-label="Contact and social links">
-            <a class="contact-icon-link" href="mailto:nuredink765@gmail.com" aria-label="Email Nuredin Kebede" data-tooltip="Email"><i data-lucide="mail"></i></a>
-            <a class="contact-icon-link" href="https://github.com/nuredev55" aria-label="GitHub profile" data-tooltip="GitHub" target="_blank" rel="noopener noreferrer"><span class="github-mark" aria-hidden="true"></span></a>
-            <a class="contact-icon-link" href="https://www.linkedin.com/in/nuredin-kebede-252832377" aria-label="LinkedIn profile" data-tooltip="LinkedIn" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM6.995 20.452H3.67V9h3.325v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-            </a>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-heading reveal">
+          <p class="eyebrow">What I'm learning</p>
+          <h2 id="skills-title">Skills</h2>
+          <p>Levels describe where I honestly am today: Studied, Practicing, Learning, or Exploring.</p>
+        </header>
+        <div class="skill-grid">
+          <section class="panel reveal" aria-labelledby="skills-programming">
+            <h3 class="group-title" id="skills-programming">Programming</h3>
+            <ul class="item-list">
+              <li class="item"><span class="item-name"><img class="logo" src="assets/logos/cplusplus.svg" alt="" width="22" height="22">C++</span><span class="level">Studied</span></li>
+              <li class="item"><span class="item-name"><img class="logo" src="assets/logos/java.svg" alt="" width="22" height="22">Java</span><span class="level">Studied</span></li>
+              <li class="item"><span class="item-name"><img class="logo" src="assets/logos/javascript.svg" alt="" width="22" height="22">JavaScript</span><span class="level">Studied</span></li>
+            </ul>
+          </section>
+          <section class="panel reveal" aria-labelledby="skills-web">
+            <h3 class="group-title" id="skills-web">Web Fundamentals</h3>
+            <ul class="item-list">
+              <li class="item"><span class="item-name"><img class="logo" src="assets/logos/html5.svg" alt="" width="22" height="22">HTML5</span><span class="level">Practicing</span></li>
+              <li class="item"><span class="item-name"><img class="logo" src="assets/logos/css3.svg" alt="" width="22" height="22">CSS3</span><span class="level">Practicing</span></li>
+            </ul>
+          </section>
+          <section class="panel reveal" aria-labelledby="skills-os">
+            <h3 class="group-title" id="skills-os">Operating Systems</h3>
+            <ul class="item-list">
+              <li class="item"><span class="item-name"><img class="logo" src="assets/logos/linux.svg" alt="" width="22" height="22">Linux</span><span class="level">Learning</span></li>
+              <li class="item"><span class="item-name"><img class="logo" src="assets/logos/ubuntu.svg" alt="" width="22" height="22">Ubuntu</span><span class="level">Learning</span></li>
+            </ul>
+          </section>
+          <section class="panel reveal" aria-labelledby="skills-security">
+            <h3 class="group-title" id="skills-security">Networking and Cybersecurity Fundamentals</h3>
+            <ul class="item-list">
+              <li class="item"><span class="item-name"><span class="logo logo-icon"><i data-lucide="network"></i></span>Networking Fundamentals</span><span class="level">Learning</span></li>
+              <li class="item"><span class="item-name"><span class="logo logo-icon"><i data-lucide="shield-check"></i></span>Security Concepts</span><span class="level">Learning</span></li>
+              <li class="item"><span class="item-name"><span class="logo logo-icon"><i data-lucide="globe"></i></span>Web Application Security</span><span class="level">Exploring</span></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TOOLS -->
+    <section class="section section-alt" id="tools" aria-labelledby="tools-title">
+      <div class="container">
+        <header class="section-heading reveal">
+          <p class="eyebrow">Tools &amp; platforms</p>
+          <h2 id="tools-title">Tools</h2>
+          <p>Tools I use day to day or am learning. Security tools are added only once I have actually used them.</p>
+        </header>
+        <div class="tool-grid">
+          <section class="panel reveal" aria-labelledby="tools-dev">
+            <h3 class="group-title" id="tools-dev"><i data-lucide="code-xml"></i>Development</h3>
+            <ul class="item-list">
+              <li class="item"><span class="item-name"><span class="logo logo-icon"><i data-lucide="code-xml"></i></span>Visual Studio Code</span></li>
+              <li class="item"><span class="item-name"><img class="logo" src="assets/logos/git.svg" alt="" width="22" height="22">Git</span><span class="level">Familiar</span></li>
+              <li class="item"><span class="item-name"><img class="logo" src="assets/logos/github.svg" alt="" width="22" height="22">GitHub</span><span class="level">Familiar</span></li>
+            </ul>
+          </section>
+          <section class="panel reveal" aria-labelledby="tools-os">
+            <h3 class="group-title" id="tools-os"><i data-lucide="monitor"></i>Operating Systems</h3>
+            <ul class="item-list">
+              <li class="item"><span class="item-name"><img class="logo" src="assets/logos/ubuntu.svg" alt="" width="22" height="22">Ubuntu Linux</span><span class="level">Learning</span></li>
+              <li class="item"><span class="item-name"><span class="logo logo-icon"><i data-lucide="square-terminal"></i></span>Linux Command Line</span><span class="level">Learning</span></li>
+            </ul>
+          </section>
+          <section class="panel reveal" aria-labelledby="tools-net">
+            <h3 class="group-title" id="tools-net"><i data-lucide="network"></i>Networking</h3>
+            <ul class="item-list">
+              <li class="item"><span class="item-name"><span class="logo logo-icon"><i data-lucide="router"></i></span>Linux Networking Utilities</span><span class="level">Learning</span></li>
+            </ul>
+          </section>
+          <section class="panel reveal" aria-labelledby="tools-sec">
+            <h3 class="group-title" id="tools-sec"><i data-lucide="shield"></i>Cybersecurity</h3>
+            <p class="panel-note">No security tools listed yet. They will be added here as I use them in authorized lab environments.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROJECTS -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-heading reveal">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="projects-title">Projects</h2>
+        </header>
+
+        <section class="project-group reveal" aria-labelledby="featured-title">
+          <h3 class="group-title" id="featured-title">Featured Projects</h3>
+          <!--
+            When a project is complete and published, replace the empty state below with a card like this:
+            <div class="card-grid">
+              <article class="card">
+                <div class="card-head"><span class="tag">Category</span><span class="status completed">Completed</span></div>
+                <h4>Project title</h4>
+                <p>One or two sentences describing what it does.</p>
+                <p class="meta-row"><span>Technologies</span><strong>HTML · CSS · JavaScript</strong></p>
+                <p class="card-links"><a href="REPOSITORY_URL">GitHub</a><a href="LIVE_DEMO_URL">Live demo</a></p>
+              </article>
+            </div>
+          -->
+          <div class="empty-state">
+            <i data-lucide="folder-git-2"></i>
+            <p>No completed projects yet. Finished and published work will appear here.</p>
           </div>
-        </div>
+        </section>
+
+        <section class="project-group reveal" aria-labelledby="upcoming-title">
+          <h3 class="group-title" id="upcoming-title">Upcoming Projects</h3>
+          <div class="card-grid">
+            <article class="card card-planned">
+              <div class="card-head"><span class="tag">Documentation</span><span class="status planned">Planned</span></div>
+              <h4>Cybersecurity Learning Documentation</h4>
+              <p>Study notes, lab observations, and lessons learned, written up as I practice.</p>
+              <p class="meta-row"><span>Technologies</span><strong>Markdown · Git</strong></p>
+            </article>
+          </div>
+        </section>
       </div>
     </section>
 
-    <section class="section" id="labs">
+    <!-- 6. LABS -->
+    <section class="section section-alt" id="labs" aria-labelledby="labs-title">
       <div class="container">
-        <div class="section-heading reveal">
+        <header class="section-heading reveal">
           <p class="eyebrow">Practical learning</p>
-          <h2>Labs &amp; <span>Technical Writing</span></h2>
+          <h2 id="labs-title">Labs</h2>
+          <p>Hands-on exercises grouped by topic. A lab is marked In Progress or Completed only after I have actually started or finished it.</p>
+        </header>
+
+        <p class="lab-summary reveal" id="lab-summary">
+          <span><b data-count="completed">0</b> Completed</span>
+          <span><b data-count="in-progress">0</b> In Progress</span>
+          <span><b data-count="planned">9</b> Planned</span>
+        </p>
+
+        <div class="lab-groups">
+          <section class="lab-group reveal" aria-labelledby="linux-labs">
+            <h3 class="group-title" id="linux-labs"><i data-lucide="terminal"></i>Linux Labs</h3>
+            <div class="card-grid">
+              <article class="card">
+                <div class="card-head"><span class="tag">Linux</span><span class="status planned">Planned</span></div>
+                <h4>Command-Line Fundamentals</h4>
+                <p>Navigation, files, text tools, and shell basics on Ubuntu.</p>
+                <p class="meta-row"><span>Tools</span><strong>Ubuntu · Terminal</strong></p>
+              </article>
+              <article class="card">
+                <div class="card-head"><span class="tag">Linux</span><span class="status planned">Planned</span></div>
+                <h4>File Permissions and User Management</h4>
+                <p>Permissions, ownership, groups, and basic account controls.</p>
+                <p class="meta-row"><span>Tools</span><strong>Ubuntu · Terminal</strong></p>
+              </article>
+              <article class="card">
+                <div class="card-head"><span class="tag">Linux</span><span class="status planned">Planned</span></div>
+                <h4>System Administration Basics</h4>
+                <p>Processes, services, package management, and system configuration.</p>
+                <p class="meta-row"><span>Tools</span><strong>Ubuntu · Terminal</strong></p>
+              </article>
+            </div>
+          </section>
+
+          <section class="lab-group reveal" aria-labelledby="network-labs">
+            <h3 class="group-title" id="network-labs"><i data-lucide="network"></i>Networking Labs</h3>
+            <div class="card-grid">
+              <article class="card">
+                <div class="card-head"><span class="tag">Networking</span><span class="status planned">Planned</span></div>
+                <h4>IP Addressing, Interfaces and Routing</h4>
+                <p>IP addressing basics, plus inspecting network interfaces and routing tables.</p>
+                <p class="meta-row"><span>Tools</span><strong>Linux networking commands</strong></p>
+              </article>
+              <article class="card">
+                <div class="card-head"><span class="tag">Networking</span><span class="status planned">Planned</span></div>
+                <h4>DNS and Connectivity Checks</h4>
+                <p>Resolving names and diagnosing connectivity problems step by step.</p>
+                <p class="meta-row"><span>Tools</span><strong>Linux networking commands</strong></p>
+              </article>
+              <article class="card">
+                <div class="card-head"><span class="tag">Networking</span><span class="status planned">Planned</span></div>
+                <h4>Network Traffic Analysis</h4>
+                <p>Reading captured traffic in an isolated environment I own or am authorized to use.</p>
+                <p class="meta-row"><span>Tools</span><strong>Wireshark · Isolated lab</strong></p>
+              </article>
+            </div>
+          </section>
+
+          <section class="lab-group reveal" aria-labelledby="security-labs">
+            <h3 class="group-title" id="security-labs"><i data-lucide="shield"></i>Cybersecurity Fundamentals</h3>
+            <div class="card-grid">
+              <article class="card">
+                <div class="card-head"><span class="tag">Cybersecurity</span><span class="status planned">Planned</span></div>
+                <h4>Security Concepts and Terminology</h4>
+                <p>Core ideas such as the CIA triad, threats, vulnerabilities, and risk.</p>
+                <p class="meta-row"><span>Focus</span><strong>Study notes</strong></p>
+              </article>
+              <article class="card">
+                <div class="card-head"><span class="tag">Cybersecurity</span><span class="status planned">Planned</span></div>
+                <h4>Defensive Security Exercises</h4>
+                <p>Hardening basics and everyday security practices.</p>
+                <p class="meta-row"><span>Tools</span><strong>Ubuntu · Terminal</strong></p>
+              </article>
+              <article class="card">
+                <div class="card-head"><span class="tag">Cybersecurity</span><span class="status planned">Planned</span></div>
+                <h4>Basic Vulnerability Assessment</h4>
+                <p>Scoping, assessing, and reporting in an authorized practice environment.</p>
+                <p class="meta-row"><span>Environment</span><strong>Authorized practice lab</strong></p>
+              </article>
+            </div>
+          </section>
         </div>
-        <div class="lab-grid">
-          <article class="lab-card reveal">
-            <div class="lab-card-heading"><i data-lucide="network"></i><span class="lab-status">PLANNED</span></div>
-            <h3>Network Traffic Analysis</h3>
-            <p>Analyze authorized traffic in a controlled lab.</p>
-            <p class="lab-tools"><span>Tools</span><strong>Wireshark · Isolated lab</strong></p>
-          </article>
-          <article class="lab-card reveal">
-            <div class="lab-card-heading"><i data-lucide="square-terminal"></i><span class="lab-status">PLANNED</span></div>
-            <h3>Linux Security Practice</h3>
-            <p>Practice Linux access control in a local virtual machine.</p>
-            <p class="lab-tools"><span>Tools</span><strong>Linux VM · Terminal</strong></p>
-          </article>
-          <article class="lab-card reveal">
-            <div class="lab-card-heading"><i data-lucide="shield-alert"></i><span class="lab-status">PLANNED</span></div>
-            <h3>Basic Vulnerability Assessment</h3>
-            <p>Practice assessment scoping and reporting in an authorized lab.</p>
-            <p class="lab-tools"><span>Environment</span><strong>Lab · Documentation</strong></p>
-          </article>
-          <article class="lab-card reveal">
-            <div class="lab-card-heading"><i data-lucide="globe-lock"></i><span class="lab-status">PLANNED</span></div>
-            <h3>Web Application Security Testing</h3>
-            <p>Explore web security using an intentionally vulnerable local application.</p>
-            <p class="lab-tools"><span>Environment</span><strong>Local lab · OWASP</strong></p>
-          </article>
+
+        <div class="lab-notes reveal">
+          <section class="panel" aria-labelledby="lab-record-title">
+            <div class="panel-heading"><i data-lucide="notebook-pen"></i><h3 id="lab-record-title">How I document each lab</h3></div>
+            <ul class="icon-list record-list">
+              <li><i data-lucide="target"></i>Objective</li>
+              <li><i data-lucide="server"></i>Environment</li>
+              <li><i data-lucide="square-terminal"></i>Tools and commands</li>
+              <li><i data-lucide="eye"></i>What I observed</li>
+              <li><i data-lucide="lightbulb"></i>What I learned</li>
+            </ul>
+          </section>
+          <p class="ethics-note"><i data-lucide="shield-check"></i><span>All practical security testing is limited to systems I own or have explicit permission to assess.</span></p>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt cybersecurity-section" id="cybersecurity">
+    <!-- 7. CERTIFICATIONS -->
+    <section class="section" id="certifications" aria-labelledby="certifications-title">
       <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Areas of interest</p>
-          <h2>Cybersecurity <span>Focus</span></h2>
-        </div>
-        <div class="focus-grid">
-          <article class="focus-card reveal"><div class="focus-card-head"><i data-lucide="network"></i><span class="focus-number">01</span></div><h3>Network Security</h3><b class="learning-tag">Learning</b></article>
-          <article class="focus-card reveal"><div class="focus-card-head"><i data-lucide="server"></i><span class="focus-number">02</span></div><h3>Linux &amp; System Security</h3><b class="learning-tag">Learning</b></article>
-          <article class="focus-card reveal"><div class="focus-card-head"><i data-lucide="globe"></i><span class="focus-number">03</span></div><h3>Web Application Security</h3><b class="learning-tag">Exploring</b></article>
-          <article class="focus-card reveal"><div class="focus-card-head"><i data-lucide="shield"></i><span class="focus-number">04</span></div><h3>Ethical Hacking</h3><b class="learning-tag">Planned</b></article>
-          <article class="focus-card reveal"><div class="focus-card-head"><i data-lucide="lock-keyhole"></i><span class="focus-number">05</span></div><h3>Information Security</h3><b class="learning-tag">Learning</b></article>
-          <article class="focus-card reveal"><div class="focus-card-head"><i data-lucide="activity"></i><span class="focus-number">06</span></div><h3>Security Operations</h3><b class="learning-tag">Exploring</b></article>
-        </div>
-        <div class="ethics-note"><i data-lucide="shield-check"></i><p>All practical security testing is performed only in systems I own or have explicit permission to assess.</p></div>
-      </div>
-    </section>
-
-    <section class="section" id="tools">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Tools &amp; exploration</p>
-          <h2>Tools to <span>Explore</span></h2>
-        </div>
-        <div class="tool-card-grid reveal">
-          <article class="tool-card"><span class="tool-icon tool-logo"><img src="assets/logos/kalilinux.svg" alt="Kali Linux dragon logo"></span><div><h3>Kali Linux</h3></div><span class="tool-status explore">To explore</span></article>
-          <article class="tool-card"><span class="tool-icon tool-logo"><img src="assets/logos/wireshark.svg" alt="Wireshark logo"></span><div><h3>Wireshark</h3></div><span class="tool-status explore">To explore</span></article>
-          <article class="tool-card"><span class="tool-icon tool-wordmark" aria-hidden="true"><b>Nmap</b></span><div><h3>Nmap</h3></div><span class="tool-status explore">To explore</span></article>
-          <article class="tool-card"><span class="tool-icon tool-logo"><img src="assets/logos/burpsuite.svg" alt="Burp Suite logo"></span><div><h3>Burp Suite</h3></div><span class="tool-status explore">To explore</span></article>
-          <article class="tool-card"><span class="tool-icon tool-logo"><img src="assets/logos/metasploit.svg" alt="Metasploit logo"></span><div><h3>Metasploit</h3></div><span class="tool-status explore">To explore</span></article>
+        <header class="section-heading reveal">
+          <p class="eyebrow">Credentials</p>
+          <h2 id="certifications-title">Certifications</h2>
+        </header>
+        <div class="empty-state reveal">
+          <i data-lucide="badge-check"></i>
+          <p>No certifications added yet. Certifications will be added as I earn them.</p>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt" id="education">
+    <!-- 8. CONTACT -->
+    <section class="section section-alt contact-section" id="contact" aria-labelledby="contact-title">
       <div class="container">
-        <div class="section-heading reveal"><p class="eyebrow">Education</p><h2>Academic <span>Foundation</span></h2></div>
-        <article class="education-card reveal">
-          <div class="education-icon"><i data-lucide="graduation-cap"></i></div>
-          <div class="education-details"><h3>Bachelor of Science in Computer Science</h3><p class="institution">Jimma University · Ethiopia</p></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section section-alt contact-section" id="contact">
-      <div class="container">
-        <div class="section-heading reveal"><p class="eyebrow">Contact</p><h2>Let's <span>Connect</span></h2></div>
-        <p class="contact-intro reveal">Interested in connecting, collaborating, or discussing technology and cybersecurity? Feel free to reach out.</p>
-        <div class="contact-links reveal" role="group" aria-label="Contact and social links">
-          <a class="contact-icon-link" href="mailto:nuredink765@gmail.com" aria-label="Email Nuredin Kebede" data-tooltip="Email">
-            <i data-lucide="mail"></i>
-          </a>
-          <a class="contact-icon-link" href="https://github.com/nuredev55" aria-label="GitHub profile" data-tooltip="GitHub" target="_blank" rel="noopener noreferrer">
-            <span class="github-mark" aria-hidden="true"></span>
-          </a>
-          <a class="contact-icon-link" href="https://www.linkedin.com/in/nuredin-kebede-252832377" aria-label="LinkedIn profile" data-tooltip="LinkedIn" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM6.995 20.452H3.67V9h3.325v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          </a>
-        </div>
+        <header class="section-heading centered reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let's Connect</h2>
+          <p>Interested in connecting, collaborating, or talking about technology and cybersecurity? Feel free to reach out.</p>
+        </header>
+        <ul class="contact-list reveal" aria-label="Contact links">
+          <li>
+            <a class="contact-link" href="mailto:nuredink765@gmail.com" aria-label="Email">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-link" href="https://github.com/nuredev55" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)">
+              <span class="contact-icon" aria-hidden="true"><img src="assets/logos/github-light.svg" alt="" width="24" height="24"></span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-link" href="https://www.linkedin.com/in/nuredin-kebede-252832377" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM6.995 20.452H3.67V9h3.325v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </span>
+            </a>
+          </li>
+        </ul>
       </div>
     </section>
   </main>
@@ -305,22 +416,27 @@
   <footer class="footer">
     <div class="container footer-main">
       <div class="footer-identity">
-        <a class="brand" href="#home"><span class="brand-mark">NK</span><span class="brand-name">Nuredin Kebede</span></a>
+        <a class="brand" href="#home" aria-label="Nuredin Kebede, back to top"><span class="brand-mark">NK</span><span class="brand-name">Nuredin Kebede</span></a>
         <p>Computer Science Student<br>Jimma University, Ethiopia</p>
       </div>
       <nav class="footer-column" aria-label="Quick links">
         <h2>Quick Links</h2>
-        <a href="#home">Home</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#labs">Labs</a><a href="#contact">Contact</a>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#tools">Tools</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#labs">Labs</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+        </ul>
       </nav>
-      <div class="footer-column">
-        <h2>Connect</h2>
-        <a href="mailto:nuredink765@gmail.com">Email</a>
-        <a href="https://www.linkedin.com/in/nuredin-kebede-252832377" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://github.com/nuredev55" target="_blank" rel="noopener noreferrer">GitHub</a>
-      </div>
     </div>
-    <div class="container footer-bottom"><span>© <span id="year">2026</span> Nuredin Kebede. All rights reserved.</span><span>Built with HTML, CSS &amp; JavaScript.</span></div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Nuredin Kebede. All rights reserved.</span>
+    </div>
   </footer>
+
   <script src="js/script.js" defer></script>
 </body>
 </html>
